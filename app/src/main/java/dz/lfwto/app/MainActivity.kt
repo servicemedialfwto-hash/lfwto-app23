@@ -340,7 +340,7 @@ class MainActivity : AppCompatActivity() {
         } catch (_: Exception) { JSONObject() }
         val endpoint = config.optString("weekMatchesUrl", "").trim()
         if (endpoint.isEmpty() || endpoint.contains("__GITHUB_")) {
-            if (cached == null) deliverWeekMatches(null, "La source des rencontres n'est pas encore configurée.")
+            if (usableCache == null) deliverWeekMatches(null, "La source des rencontres n'est pas encore configurée.")
             return
         }
 

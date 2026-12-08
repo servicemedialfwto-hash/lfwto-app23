@@ -46,7 +46,7 @@ function tile(ic,t,s,fn,cls){var b=el("button","tile"+(cls?" "+cls:""));b.append
 function row(ic,t,s,fn){var b=el("button","row");b.appendChild(el("div","ic",ic));var d=el("div");d.appendChild(el("b",null,t));if(s)d.appendChild(el("span",null,s));b.appendChild(d);b.onclick=fn;return b}
 function home(){level="home";document.getElementById("t").textContent="Plus";document.getElementById("s").textContent="Services de la ligue";m.innerHTML="";
 var g=el("div","tiles");
-g.appendChild(tile("📰","Actualités","Communiqués officiels",function(){nat("go","actus")}));
+
 var nt=tile("🔔","Notifications","Alertes et historique",function(){nat("go","cloche")});
 var un=0;try{un=(window.Native&&Native.unread)?Native.unread():0}catch(e){}
 if(un>0){var dot=el("span","dot",String(un>9?"9+":un));nt.querySelector(".ic").appendChild(dot)}
